@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\home\\\\Downloads\\\\portfolio-thiago\\\\portfolio-thiago\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(ConvertTo-Csv -NoTypeInformation)",
+      "Bash(Out-String)",
+      "PowerShell(Start-Process \"C:\\\\Users\\\\home\\\\Downloads\\\\portfolio-thiago\\\\portfolio-thiago\\\\index.html\")",
+      "WebFetch(domain:github.com)",
+      "PowerShell(Start-Process \"C:\\\\Users\\\\home\\\\Downloads\\\\portfolio-thiago\\\\portfolio-thiago\\\\Portfolio.html\")"
+    ]
+  }
+}

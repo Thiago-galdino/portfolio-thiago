@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thiago Galdino - Desenvolvedor Full Stack freelancer especializado em React, Node.js e Python. Criando soluções web modernas e responsivas em Fortaleza, CE.">
+    <meta name="keywords" content="desenvolvedor full stack, freelancer, React, Node.js, Python, desenvolvimento web, Fortaleza, Ceará">
+    <meta name="author" content="Thiago Galdino">
+    <meta property="og:title" content="Thiago Galdino | Desenvolvedor Full Stack">
+    <meta property="og:description" content="Desenvolvedor Full Stack freelancer criando soluções digitais inovadoras. React, Node.js, Python.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/profile.jfif">
+    <link rel="icon" type="image/png" href="assets/images/galg_sousa.png">
+    <title>Thiago Galdino | Desenvolvedor Full Stack</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-code"></i>
+                    Thiago<span>Galdino</span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#projects">Projetos</a></li>
+                    <li><a href="#services">Serviços</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-rocket"></i> Desenvolvedor Full Stack
+                </div>
+                <h1>Transformando ideias em <span>soluções digitais</span></h1>
+                <p>Sou um desenvolvedor apaixonado por criar experiências digitais excepcionais. Combinando design criativo e tecnologia de ponta para entregar soluções inovadoras.</p>
+                <div class="btn-group">
+                    <a href="#projects" class="btn">
+                        <i class="fas fa-eye"></i> Ver Projetos
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i> Entrar em Contato
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-number" data-target="20">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projetos</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Clientes</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Anos de Exp.</span>
+                    </div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Tecnologias</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Sobre Mim</h2>
+                <p>Conheça um pouco sobre minha jornada, habilidades e experiência</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <h3>Desenvolvendo Soluções Inovadoras</h3>
+                    <p>Sou um desenvolvedor full stack com experiência em criar aplicações web modernas e responsivas. Já trabalhei com clientes reais, entregando desde landing pages até sistemas completos com React, Next.js, Node.js e MongoDB.</p>
+                    <p>Apaixonado por tecnologia e sempre aprendendo, também trabalho com automação e inteligência artificial usando Python — trazendo soluções inovadoras para cada projeto.</p>
+
+                    <div class="skills-container">
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>JavaScript</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>React</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Node.js</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Python</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tech-tags">
+                        <h4>Stack completa</h4>
+                        <div class="tags-grid">
+                            <span class="tag"><i class="fab fa-react"></i> React</span>
+                            <span class="tag">Next.js</span>
+                            <span class="tag"><i class="fab fa-node-js"></i> Node.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag"><i class="fab fa-python"></i> Python</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">JWT Auth</span>
+                            <span class="tag"><i class="fab fa-js"></i> JavaScript</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">REST APIs</span>
+                            <span class="tag"><i class="fab fa-git-alt"></i> Git</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image reveal delay-2">
+                    <div class="floating-element">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="floating-element">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="profile-card">
+                        <img src="assets/images/profile.jfif" alt="Thiago Galdino" class="profile-img">
+                        <h4>Thiago Galdino</h4>
+                        <p>Desenvolvedor Full Stack</p>
+                        <a href="Portfolio.html" class="btn">
+                            <i class="fas fa-download"></i> Baixar CV
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Meus Projetos</h2>
+                <p>Alguns dos trabalhos que desenvolvi ao longo da minha carreira</p>
+            </div>
+
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="cliente">Clientes</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Shema - Sistema de Gestão -->
+                <div class="project-card reveal" data-category="fullstack">
+                    <img src="assets/images/projects/shema.png" alt="Shema Sistema de Gestão" class="project-img">
+                    <div class="project-info">
+                        <span class="project-highlight">Destaque</span>
+                        <h3>Shema — Sistema de Gestão</h3>
+                        <p>Plataforma completa para gestão institucional com dashboard em tempo real, autenticação JWT e controle de usuários por perfil.</p>
+                        <div class="project-tech">
+                            <span class="tech">Next.js</span>
+                            <span class="tech">React</span>
+                            <span class="tech">Node.js</span>
+                            <span class="tech">MongoDB</span>
+                            <span class="tech">JWT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Thiago-galdino/shema" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carol Xavier Make Up -->
+                <div class="project-card reveal delay-1" data-category="cliente">
+                    <img src="assets/images/projects/carol_xavier.png" alt="Carol Xavier Make Up" class="project-img">
+                    <div class="project-info">
+                        <span class="project-highlight project-highlight--client">Cliente</span>
+                        <h3>Carol Xavier Make Up</h3>
+                        <p>Site profissional para artista de maquiagem com portfólio de trabalhos, galeria de fotos e informações de contato.</p>
+                        <div class="project-tech">
+                            <span class="tech">HTML5</span>
+                            <span class="tech">CSS3</span>
+                            <span class="tech">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Thiago-galdino/carol_xavier" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                            <a href="https://thiago-galdino.github.io/carol_xavier/" class="project-link" target="_blank" rel="noopener">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pudim Gourmet -->
+                <div class="project-card reveal delay-2" data-category="cliente">
+                    <img src="assets/images/projects/pudim_gourmet.png" alt="Pudim Gourmet" class="project-img">
+                    <div class="project-info">
+                        <span class="project-highlight project-highlight--client">Cliente</span>
+                        <h3>Pudim Gourmet</h3>
+                        <p>Landing page para marca artesanal de pudim gourmet com design elegante e foco em conversão de clientes.</p>
+                        <div class="project-tech">
+                            <span class="tech">HTML5</span>
+                            <span class="tech">CSS3</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Thiago-galdino/Pudim_Gourmet" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                            <a href="https://thiago-galdino.github.io/Pudim_Gourmet/" class="project-link" target="_blank" rel="noopener">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BomViver+ -->
+                <div class="project-card reveal delay-1" data-category="web">
+                    <img src="assets/images/projects/project1.png" alt="Bom Viver +" class="project-img">
+                    <div class="project-info">
+                        <h3>Marcação e Agendamento de Consultas</h3>
+                        <p>Sistema de marcação e agendamento com lógica de programação e estruturação de dados.</p>
+                        <div class="project-tech">
+                            <span class="tech">HTML5</span>
+                            <span class="tech">CSS3</span>
+                            <span class="tech">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Thiago-galdino/BomViver-" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                            <a href="https://thiago-galdino.github.io/BomViver-/" class="project-link" target="_blank" rel="noopener">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Opa-Flix -->
+                <div class="project-card reveal delay-2" data-category="fullstack">
+                    <img src="assets/images/projects/project2.png" alt="Catálogo de Filmes" class="project-img">
+                    <div class="project-info">
+                        <h3>Catálogo de Filmes</h3>
+                        <p>Catálogo interativo com manipulação de DOM, design responsivo e integração com API externa de filmes.</p>
+                        <div class="project-tech">
+                            <span class="tech">HTML5</span>
+                            <span class="tech">CSS3</span>
+                            <span class="tech">JavaScript</span>
+                            <span class="tech">API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Thiago-galdino/Opa-Flix" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i> Código
+                            </a>
+                            <a href="https://thiago-galdino.github.io/Opa-Flix/" class="project-link" target="_blank" rel="noopener">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-cta">
+                <a href="https://github.com/Thiago-galdino?tab=repositories" class="btn btn-outline" target="_blank" rel="noopener">
+                    <i class="fab fa-github"></i> Ver todos os 26 projetos no GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Meus Serviços</h2>
+                <p>Soluções digitais personalizadas para o seu negócio</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Sites responsivos, landing pages e sistemas web modernos com foco em performance e experiência do usuário.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Landing Pages</li>
+                        <li><i class="fas fa-check"></i> Sites Institucionais</li>
+                        <li><i class="fas fa-check"></i> Sistemas Web</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline service-btn">Solicitar Orçamento</a>
+                </div>
+                <div class="service-card featured reveal delay-1">
+                    <div class="service-badge">Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Full Stack</h3>
+                    <p>Desenvolvimento completo de aplicações com front-end, back-end e banco de dados integrados.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> React / Node.js</li>
+                        <li><i class="fas fa-check"></i> APIs REST</li>
+                        <li><i class="fas fa-check"></i> Banco de Dados</li>
+                    </ul>
+                    <a href="#contact" class="btn service-btn">Solicitar Orçamento</a>
+                </div>
+                <div class="service-card reveal delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Back-End & APIs</h3>
+                    <p>Desenvolvimento de APIs robustas, integrações com serviços externos e automações de processos.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> APIs REST</li>
+                        <li><i class="fas fa-check"></i> Integrações</li>
+                        <li><i class="fas fa-check"></i> Automações</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline service-btn">Solicitar Orçamento</a>
+                </div>
+                <div class="service-card reveal delay-3">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Automação com Python</h3>
+                    <p>Automação de processos repetitivos, scripts inteligentes e soluções com inteligência artificial para o seu negócio.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Automação de Tarefas</li>
+                        <li><i class="fas fa-check"></i> Inteligência Artificial</li>
+                        <li><i class="fas fa-check"></i> Scripts & Bots</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline service-btn">Solicitar Orçamento</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona Section -->
+    <section class="section how-section" id="how">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Como Funciona</h2>
+                <p>Do primeiro contato à entrega — simples e sem surpresas</p>
+            </div>
+            <div class="how-grid">
+                <div class="how-step reveal">
+                    <div class="how-number">01</div>
+                    <div class="how-icon"><i class="fas fa-comment-dots"></i></div>
+                    <h3>Você entra em contato</h3>
+                    <p>Me mande uma mensagem pelo WhatsApp ou formulário contando o que precisa. Pode ser uma ideia ainda vaga — a gente define tudo juntos.</p>
+                </div>
+                <div class="how-connector"></div>
+                <div class="how-step reveal delay-1">
+                    <div class="how-number">02</div>
+                    <div class="how-icon"><i class="fas fa-file-alt"></i></div>
+                    <h3>Proposta em 24h</h3>
+                    <p>Você recebe uma proposta clara com escopo, prazo e valor. Sem surpresas — só avançamos quando tudo estiver alinhado e aprovado por você.</p>
+                </div>
+                <div class="how-connector"></div>
+                <div class="how-step reveal delay-2">
+                    <div class="how-number">03</div>
+                    <div class="how-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>Projeto entregue</h3>
+                    <p>Acompanhe o desenvolvimento com atualizações regulares. Você aprova cada etapa antes da entrega final.</p>
+                </div>
+            </div>
+            <div class="how-cta reveal">
+                <p>Pronto para tirar sua ideia do papel?</p>
+                <a href="https://wa.me/5585986788455?text=Olá%20Thiago,%20gostaria%20de%20um%20orçamento!"
+                   class="btn how-whatsapp-btn" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i> Falar pelo WhatsApp agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Depoimentos</h2>
+                <p>O que clientes dizem sobre o trabalho</p>
+            </div>
+            <div class="testimonials-grid">
+
+                <!-- Depoimento 1 — Carol Xavier -->
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Substitua por depoimento real — entre em contato com a Carol Xavier e peça uma frase sobre o site que você desenvolveu para ela."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">CX</div>
+                        <div class="testimonial-info">
+                            <strong>Carol Xavier</strong>
+                            <span>Artista de Maquiagem</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 2 — Pudim Gourmet -->
+                <div class="testimonial-card reveal delay-1">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Substitua por depoimento real — entre em contato com o cliente do Pudim Gourmet e peça uma frase sobre a landing page entregue."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">PG</div>
+                        <div class="testimonial-info">
+                            <strong>Pudim Gourmet</strong>
+                            <span>Negócio Artesanal · Fortaleza, CE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 3 — Shema -->
+                <div class="testimonial-card reveal delay-2">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Substitua por depoimento real — peça para o responsável da Igreja Batista Shema dar um feedback sobre o sistema de gestão entregue."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SH</div>
+                        <div class="testimonial-info">
+                            <strong>Igreja Batista Shema</strong>
+                            <span>Sistema de Gestão</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>Entre em Contato</h2>
+                <p>Vamos conversar sobre seu próximo projeto ou oportunidade</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item reveal">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <a href="mailto:blindad362@gmail.com">blindad362@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item reveal delay-1">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/5585986788455?text=Olá%20Thiago,%20gostaria%20de%20um%20orçamento!" target="_blank" rel="noopener">+55 (85) 98678-8455</a>
+                        </div>
+                    </div>
+                    <div class="contact-item reveal delay-2">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Localização</h4>
+                            <p>Fortaleza, CE — Brasil</p>
+                        </div>
+                    </div>
+                    <div class="contact-item reveal delay-3">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Disponibilidade</h4>
+                            <p>Segunda — Sexta: 9:00 — 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form reveal delay-1">
+                    <form id="contactForm" action="https://formspree.io/f/mzznpbyz" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" class="form-control" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" class="form-control" placeholder="Seu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="subject" class="form-control" placeholder="Assunto" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" class="form-control" placeholder="Sua Mensagem" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" id="submitBtn">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Thiago Galdino</h3>
+                    <p>Desenvolvedor Full Stack apaixonado por criar soluções digitais inovadoras e funcionais.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/Thiago-galdino" class="social-link" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/thiago-galdino1/?trk=opento_sprofile_topcard" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.instagram.com/galg.sousa/" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/5585986788455?text=Olá%20Thiago,%20gostaria%20de%20um%20orçamento!" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Início</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> Sobre</a></li>
+                        <li><a href="#projects"><i class="fas fa-chevron-right"></i> Projetos</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Serviços</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Serviços</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Desenvolvimento Web</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Full Stack</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Back-End & APIs</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Manutenção & Suporte</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Inscreva-se para receber atualizações sobre novos projetos e artigos.</p>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Seu Email">
+                    </div>
+                    <button class="btn">Inscrever</button>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Thiago Galdino. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5585986788455?text=Olá%20Thiago,%20gostaria%20de%20um%20orçamento!"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener"
+       aria-label="Fale pelo WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
